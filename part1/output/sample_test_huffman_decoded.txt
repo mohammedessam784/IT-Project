@@ -1,0 +1,6 @@
+Information theory studies the quantification, storage, and communication of information.
+It was established by Claude Shannon in 1948!  "Entropy" measures uncertainty; (H <= L < H+1).
+
+نظرية المعلومات تدرس كمية المعلومات وتخزينها ونقلها.
+الترميز بطريقة هوفمان يقلل عدد البتات، بدون أي فقد في البيانات؟
+Mixed line: Huffman = هوفمان, Shannon = شانون.
